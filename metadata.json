@@ -1,0 +1,6 @@
+{
+  "name": "Cuepage",
+  "description": "AI video script generator and script-to-text studio powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
